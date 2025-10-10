@@ -33,6 +33,7 @@ html, body {
 }
 
 .navbar-nav .nav-link {
+  font-family: 'metal mania', sans-serif;
   color: red !important;
   font-weight: 500;
   transition: color 0.3s ease;
@@ -77,7 +78,7 @@ header.masthead .container {
 }
 
 header.masthead h1 {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'metal mania', sans-serif;
   letter-spacing: 3px;
   font-size: 3rem;
   margin-bottom: 0.5rem;
@@ -264,4 +265,30 @@ footer.footer {
   transform: scale(1.05);
   box-shadow: 0 6px 18px rgba(255, 0, 87, 0.5);
   background: linear-gradient(45deg, #ff7b00, #ff0057);
+}
+
+/* ====== PORTFOLIO MODAL (PASTIKAN HANYA SATU BLOK INI) ====== */
+.portfolio-modal .modal-content {
+  /* Background pilihanmu (pilih salah satu) */
+  /* background: linear-gradient(180deg, #330000, #000000); */
+  /* background-color: #1a0000; */
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(5px);
+
+  /* Teks */
+  color: #ffffff !important; /* pakai !important jika ada aturan lain yang menimpa */
+
+  /* Gaya lain */
+  border: 2px solid #e50914;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+}
+
+/* Spesifik: pastikan judul dan paragraf jelas warnanya */
+.portfolio-modal .modal-body h2 {
+  color: #ff2b2b;
+}
+.portfolio-modal .modal-body p,
+.portfolio-modal .modal-body .lead {
+  color: #ffffff;
 }
