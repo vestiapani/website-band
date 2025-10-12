@@ -10,8 +10,8 @@ html, body {
   overflow-x: hidden;
   scroll-behavior: smooth;
   font-family: 'Roboto', sans-serif;
-  color: #fff;
-  background-color: rgb(106, 0, 0);
+  color: #000000;
+  background-color: #1a0000;
 }
 
 /* ========== NAVBAR ========== */
@@ -47,6 +47,29 @@ html, body {
   background-color: #111 !important;
   padding: 0.5rem 0;
 }
+
+/* Tombol navbar (mode mobile) */
+.navbar-toggler {
+  font-family: 'metal mania', sans-serif;
+  color: red; /* Warna teks */
+  border: 2px solid #ff0000; /* Garis luar merah */
+  background: transparent; /* Hilangkan latar belakang bawaan */
+  box-shadow: none !important; /* Hilangkan efek putih bawaan */
+  outline: none !important; /* Hilangkan garis luar (outline) */
+  transition: all 0.3s ease;
+}
+
+/* Efek hover */
+.navbar-toggler:hover {
+  color: #580000;
+  border-color: #580000;
+}
+
+.navbar-toggler:hover i {
+  color: #580000;
+}
+
+
 
 /* ========== HOME SECTION (HERO) ========== */
 header.masthead {
@@ -98,7 +121,7 @@ header.masthead p {
 }
 
 .divider-custom-line {
-  width: 100px;
+  width: 150px;
   height: 0.25rem;
   background-color: #e50914;
   border-radius: 1rem;
@@ -226,12 +249,12 @@ header.masthead {
 
 /* ABOUT */
 #about {
-  background: linear-gradient(180deg, #1a0000, #1a1a1a, #330000);
+  background: linear-gradient(180deg, #1a0000, #7b1113, #1a0000);
 }
 
 /* CONTACT */
 #contact {
-  background: linear-gradient(180deg, #330000, #330001, #330000);
+  background: linear-gradient(180deg, #1a0000, #330001, #1a0000);
 }
 
 /* FOOTER */
