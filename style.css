@@ -11,7 +11,7 @@ html, body {
   scroll-behavior: smooth;
   font-family: 'Roboto', sans-serif;
   color: #000000;
-  background-color: #1a0000;
+  background-color: #7b1113;
 }
 
 /* ========== NAVBAR ========== */
@@ -128,7 +128,7 @@ header.masthead p {
 }
 
 .divider-custom-icon {
-  color: #e50914;
+  color: #ffffff;
   margin: 0 1rem;
 }
 
@@ -169,8 +169,6 @@ header.masthead p {
 .portfolio-item:hover .portfolio-item-caption {
   opacity: 0.7;
 }
-
-/* ========== ABOUT SECTION ========== */
 
 /* ========== CONTACT SECTION ========== */
 #contact {
@@ -249,12 +247,12 @@ header.masthead {
 
 /* ABOUT */
 #about {
-  background: linear-gradient(180deg, #1a0000, #7b1113, #1a0000);
+  background: linear-gradient(180deg, #1a0000, #7b1113, #7b1113);
 }
 
 /* CONTACT */
 #contact {
-  background: linear-gradient(180deg, #1a0000, #330001, #1a0000);
+  background: linear-gradient(180deg, #7b1113, #7b1113, #1a0000);
 }
 
 /* FOOTER */
