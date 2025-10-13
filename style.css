@@ -313,3 +313,15 @@ footer.footer {
 .portfolio-modal .modal-body .lead {
   color: #ffffff;
 }
+
+/*========= ABOUT SECTION ========== */
+.member-link {
+  color: #ffffff !important; /* warna link normal */
+  text-decoration: underline !important; /* hilangkan garis bawah */
+  transition: color 0.3s ease; /* animasi halus */
+  text-underline-offset: 2px;
+}
+
+.member-link:hover {
+  color: #e50914 !important; /* warna saat di-hover */
+}
