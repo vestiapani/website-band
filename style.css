@@ -3,325 +3,339 @@
    ========================================= */
 
 /* ========== UMUM ========== */
-html, body {
-  height: auto;
-  margin: 0;
-  padding: 0;
-  overflow-x: hidden;
-  scroll-behavior: smooth;
-  font-family: 'Roboto', sans-serif;
-  color: #000000;
-  background-color: #7b1113;
+html,
+body {
+    height: auto;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    font-family: 'Roboto', sans-serif;
+    color: #000000;
+    background-color : #7b1113;
 }
 
 /* ========== NAVBAR ========== */
+
+/* Styling untuk logo di navbar */
+.navbar-logo {
+    height: 70px; /* Atur tinggi logo sesuai keinginan */
+    width: auto;  /* Lebar akan menyesuaikan secara otomatis */
+}
 .navbar {
-  background-color: rgba(0, 0, 0, 0.95) !important;
-  padding: 1rem 0;
-  transition: all 0.4s ease;
+    background-color: rgba(0, 0, 0, 0.95) !important;
+    padding: 0.2rem 0;
+    transition: all 0.4s ease;
 }
 
 .navbar-brand {
-  font-family: 'Metal Mania', sans-serif;
-  letter-spacing: 3px;
-  font-size: 2.8rem;
-  color: #ff0000 !important;
-} 
+    font-family: 'Metal Mania', sans-serif;
+    letter-spacing: 3px;
+    font-size: 2rem;
+    color: #ff0000 !important;
+}
 
 .navbar-brand:hover {
-  color: #580000 !important;
+    color: #580000 !important;
 }
 
 .navbar-nav .nav-link {
-  font-family: 'metal mania', sans-serif;
-  color: red !important;
-  font-weight: 500;
-  transition: color 0.3s ease;
+    font-family: 'metal mania', sans-serif;
+    color: red !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
 }
 
 .navbar-nav .nav-link:hover {
-  color: #580000 !important;
+    color: #580000 !important;
 }
 
 .navbar-shrink {
-  background-color: #111 !important;
-  padding: 0.5rem 0;
+    background-color: #111 !important;
+    padding: 0.5rem 0;
 }
 
-/* Tombol navbar (mode mobile) */
 .navbar-toggler {
-  font-family: 'metal mania', sans-serif;
-  color: red; /* Warna teks */
-  border: 2px solid #ff0000; /* Garis luar merah */
-  background: transparent; /* Hilangkan latar belakang bawaan */
-  box-shadow: none !important; /* Hilangkan efek putih bawaan */
-  outline: none !important; /* Hilangkan garis luar (outline) */
-  transition: all 0.3s ease;
+    font-family: 'metal mania', sans-serif;
+    color: red;
+    border: 2px solid #ff0000;
+    background: transparent;
+    box-shadow: none !important;
+    outline: none !important;
+    transition: all 0.3s ease;
 }
 
-/* Efek hover */
 .navbar-toggler:hover {
-  color: #580000;
-  border-color: #580000;
+    color: #580000;
+    border-color: #580000;
 }
 
 .navbar-toggler:hover i {
-  color: #580000;
+    color: #580000;
 }
-
-
 
 /* ========== HOME SECTION (HERO) ========== */
 header.masthead {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  position: relative;
-  z-index: 1;
-  background: linear-gradient(180deg, #000000, #7b1113, #111111);
-  background-size: cover;
-  background-position: center;
-  color: black;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(180deg, #000000, #7b1113, #7b1113);
+    background-size: cover;
+    background-position: center;
+    color: black;
 }
 
 header.masthead::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(255, 255, 255, 0);
-  z-index: 1;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0);
+    z-index: 1;
 }
 
 header.masthead .container {
-  position: relative;
-  z-index: 2;
+    position: relative;
+    z-index: 2;
 }
 
 header.masthead h1 {
-  font-family: 'metal mania', sans-serif;
-  letter-spacing: 3px;
-  font-size: 3rem;
-  margin-bottom: 0.5rem;
+    font-family: 'metal mania', sans-serif;
+    letter-spacing: 3px;
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
 }
 
 header.masthead p {
-  font-weight: 300;
-  font-size: 1.2rem;
+    font-weight: 300;
+    font-size: 1.2rem;
 }
 
 /* ========== PEMBATAS (GARIS) ========== */
 .divider-custom {
-  margin: 1.25rem 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    margin: 1.25rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .divider-custom-line {
-  width: 150px;
-  height: 0.25rem;
-  background-color: #e50914;
-  border-radius: 1rem;
+    width: 150px;
+    height: 0.25rem;
+    background-color: #e50914;
+    border-radius: 1rem;
 }
 
 .divider-custom-icon {
-  color: #ffffff;
-  margin: 0 1rem;
+    color: #ffffff;
+    margin: 0 1rem;
 }
 
 /* ========== PORTOFOLIO SECTION ========== */
+/* Tambahan untuk wrapper agar gambar portofolio 16:9 */
+.portfolio-item img {
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Rasio aspek 16:9 */
+    object-fit: cover; /* Memastikan gambar mengisi area tanpa terdistorsi */
+    height: auto; /* Memungkinkan tinggi menyesuaikan aspek rasio */
+}
+
 #portfolio {
-  background: linear-gradient(180deg, #1a0000, #330000, #0d0d0d);
-  padding: 6rem 0;
-  position: relative;
-  z-index: 0;
+    background: linear-gradient(180deg, #7b1113,#330000, #1a0000);
+    padding: 6rem 0;
+    position: relative;
+    z-index: 0;
 }
 
 .portfolio-item {
-  position: relative;
-  cursor: pointer;
-  overflow: hidden;
-  border-radius: 10px;
-  transition: transform 0.3s ease;
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
 }
 
 .portfolio-item:hover {
-  transform: scale(1.05);
+    transform: scale(1.05);
 }
 
 .portfolio-item-caption {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient( #000000, #7b1113);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(#1a0000,#000000, #7b1113);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .portfolio-item:hover .portfolio-item-caption {
-  opacity: 0.7;
+    opacity: 0.7;
+}
+
+/* ========== ABOUT SECTION ========== */
+#about {
+    background: linear-gradient(180deg, #1a0000, #7b1113, #7b1113);
+    padding-top: 6rem; /* Padding atas tetap */
+    padding-bottom: 3rem; /* Padding bawah dikurangi */
+}
+
+.member-link {
+    color: #ffffff !important;
+    text-decoration: underline !important;
+    transition: color 0.3s ease;
+    text-underline-offset: 2px;
+}
+
+.member-link:hover {
+    color: #e50914 !important;
+}
+
+/* ========== GALERI SLIDESHOW ========== */
+#gallery {
+    background: linear-gradient(180deg, #7b1113, #4a0b0c, #1a0000);
+    padding-top: 1.5rem; /* Padding atas dikurangi */
+    padding-bottom: 6rem; /* Padding bawah tetap */
+}
+
+#galleryCarousel {
+    max-width: 400px; /* Lebar maksimal slideshow */
+    margin: auto;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+.carousel-img-vertical {
+    width: 100%;
+    aspect-ratio: 3 / 4; /* Menjamin format foto 9:16 */
+    object-fit: cover ; /* Agar gambar tidak gepeng */
+    border-radius: 10px;
+}
+
+/* Mengubah warna panah navigasi menjadi putih */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(0);
+}
+
+/* Mengubah warna indikator slideshow */
+.carousel-indicators [data-bs-target] {
+    background-color: #fff;
+    opacity: 0.5;
+}
+
+.carousel-indicators .active {
+    background-color: #e50914;
+    opacity: 1;
 }
 
 /* ========== CONTACT SECTION ========== */
 #contact {
-  background: linear-gradient(180deg, #1a1a1a, #111111, #000000);
-  color: #fff;
-  padding: 6rem 0;
+    background: linear-gradient(180deg, #1a0000, #7b1113, #000000);
+    color: #fff;
+    padding: 6rem 0;
 }
 
 #contact h2 {
-  color: #e50914;
-  font-family: 'Bebas Neue', sans-serif;
-  letter-spacing: 2px;
-  margin-bottom: 2rem;
+    color: #e50914;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
 }
 
-#contact a.btn {
-  border-radius: 2rem;
-  font-weight: bold;
-  transition: all 0.3s ease;
+.instagram-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0.8rem 1.5rem;
+    background: linear-gradient(45deg, #ff0057, #ff7b00);
+    color: white;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(255, 0, 87, 0.3);
 }
 
-#contact a.btn:hover {
-  background-color: #e50914;
-  color: #fff;
+.instagram-box i {
+    font-size: 1.5rem;
+    margin-right: 8px;
+    vertical-align: top;
+}
+
+.instagram-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(255, 0, 87, 0.5);
+    background: linear-gradient(45deg, #ff7b00, #ff0057);
 }
 
 /* ========== FOOTER ========== */
 footer.footer {
-  background: linear-gradient(180deg, #000000, #1a0000);
-  color: #aaa;
-  padding: 1.5rem 0;
-  font-size: 0.9rem;
-  text-align: center;
+    background: linear-gradient(180deg, #000000, #000000);
+    color: #aaa;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+    text-align: center;
 }
 
-/* ========== REVEAL EFFECT (SCROLL ANIMATION) ========== */
+/* ========== MODAL ========== */
+.portfolio-modal .modal-content {
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(5px);
+    color: #ffffff !important;
+    border: 2px solid #e50914;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+}
+
+/* Mengubah gambar di dalam modal portofolio menjadi 16:9 */
+.portfolio-modal .modal-body img {
+    width: 100%; /* Memastikan gambar memenuhi lebar modal */
+    aspect-ratio: 16 / 9; /* Menetapkan rasio aspek 16:9 */
+    object-fit: cover; /* Mencegah gambar menjadi gepeng atau terdistorsi */
+    border-radius: 10px; /* Opsional: Menambahkan sudut melengkung agar serasi */
+}
+
+.portfolio-modal .modal-body h2 {
+    color: #ff2b2b;
+}
+
+.portfolio-modal .modal-body p,
+.portfolio-modal .modal-body .lead {
+    color: #ffffff;
+}
+
+/* ========== EFEK & RESPONSIVE ========== */
 .reveal {
-  opacity: 0;
-  transform: translateY(60px);
-  transition: all 0.8s ease;
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.8s ease;
 }
 
 .reveal.active {
-  opacity: 1;
-  transform: translateY(0);
+    opacity: 1;
+    transform: translateY(0);
 }
 
-/* ========== SCROLL MARGIN (BIAR NAVBAR GA NUTUPI) ========== */
 section {
-  scroll-margin-top: 80px;
+    scroll-margin-top: 80px;
 }
 
-/* ========== RESPONSIVE ========== */
 @media (min-width: 768px) {
-  header.masthead h1 {
-    font-size: 4rem;
-  }
-  header.masthead p {
-    font-size: 1.3rem;
-  }
-}
+    header.masthead h1 {
+        font-size: 4rem;
+    }
 
-/* =============================
-   THE ABSURD BAND - WARNA TEMA
-   ============================= */
-
-/* HOME */
-header.masthead {
-  background: linear-gradient(180deg, #000000, #7b1113, #1a0000);
-}
-
-/* PORTFOLIO */
-#portfolio {
-  background: linear-gradient(180deg, #1a0000, #7b1113, #1a0000);
-}
-
-/* ABOUT */
-#about {
-  background: linear-gradient(180deg, #1a0000, #7b1113, #7b1113);
-}
-
-/* CONTACT */
-#contact {
-  background: linear-gradient(180deg, #7b1113, #7b1113, #1a0000);
-}
-
-/* FOOTER */
-footer.footer {
-  background: linear-gradient(180deg, #000000, #1a0000);
-}
-
-/* INSTAGRAM BOX STYLE */
-.instagram-box {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 0.8rem 1.5rem;
-  background: linear-gradient(45deg, #7b1113, #ff0057, #ff7b00);
-  color: white;
-  border-radius: 50px; /* oval effect */
-  font-weight: 600;
-  font-size: 1.1rem;
-  text-decoration: none;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(255, 0, 87, 0.3);
-}
-
-.instagram-box i {
-  font-size: 1.5rem;
-  margin-right: 8px;
-  vertical-align: middle;
-}
-
-.instagram-box:hover {
-  transform: scale(1.05);
-  box-shadow: 0 6px 18px rgba(255, 0, 87, 0.5);
-  background: linear-gradient(45deg, #ff7b00, #ff0057);
-}
-
-/* ====== PORTFOLIO MODAL (PASTIKAN HANYA SATU BLOK INI) ====== */
-.portfolio-modal .modal-content {
-  /* Background pilihanmu (pilih salah satu) */
-  /* background: linear-gradient(180deg, #330000, #000000); */
-  /* background-color: #1a0000; */
-  background: rgba(0, 0, 0, 0.85);
-  backdrop-filter: blur(5px);
-
-  /* Teks */
-  color: #ffffff !important; /* pakai !important jika ada aturan lain yang menimpa */
-
-  /* Gaya lain */
-  border: 2px solid #e50914;
-  border-radius: 12px;
-  box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
-}
-
-/* Spesifik: pastikan judul dan paragraf jelas warnanya */
-.portfolio-modal .modal-body h2 {
-  color: #ff2b2b;
-}
-.portfolio-modal .modal-body p,
-.portfolio-modal .modal-body .lead {
-  color: #ffffff;
-}
-
-/*========= ABOUT SECTION ========== */
-.member-link {
-  color: #ffffff !important; /* warna link normal */
-  text-decoration: underline !important; /* hilangkan garis bawah */
-  transition: color 0.3s ease; /* animasi halus */
-  text-underline-offset: 2px;
-}
-
-.member-link:hover {
-  color: #e50914 !important; /* warna saat di-hover */
+    header.masthead p {
+        font-size: 1.3rem;
+    }
 }
