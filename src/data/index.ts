@@ -1,9 +1,9 @@
 export const portfolioData = [
   {
     id: "pkkmb",
-    title: "PKKMB 2024",
+    title: "PKKMB 2025",
     image: "/assets/img/pkkmb.jpg",
-    desc: "The Absurd mendapat kehormatan tampil di acara Pengenalan Kehidupan Kampus bagi Mahasiswa Baru (PKKMB) 2024. Dengan energi membara, kami tampil di hadapan ratusan mahasiswa baru dengan lagu-lagu penuh semangat dan kebebasan berekspresi.",
+    desc: "The Absurd mendapat kehormatan tampil di acara Pengenalan Kehidupan Kampus bagi Mahasiswa Baru (PKKMB) 2025. Dengan energi membara, kami tampil di hadapan ratusan mahasiswa baru dengan lagu-lagu penuh semangat dan kebebasan berekspresi.",
   },
   {
     id: "tb",
