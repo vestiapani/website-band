@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import { createClient } from "@/utils/supabase/clients";
 import { Star, Play, X } from "lucide-react";
-import { portfolioData } from "@/data"; // Import data lokal
+import { portfolioData } from "@/data";
 
 export default function Portfolio() {
   const [events, setEvents] = useState<any[]>([]);
@@ -24,15 +24,15 @@ export default function Portfolio() {
         id: `db-${item.id}`,
       }));
 
-      // 3. Modifikasi data lokal (samakan 'desc' jadi 'description')
+      // 3. Modifikasi data lokal
       const formattedLocalData = portfolioData.map((item) => ({
         id: `local-${item.id}`,
         title: item.title,
-        description: item.desc, // Penyesuaian nama kolom
+        description: item.desc,
         image: item.image,
       }));
 
-      // 4. Gabungkan keduanya (Data Supabase di atas, Lokal di bawah)
+      // 4. Gabungkan keduanya
       setEvents([...formattedDbData, ...formattedLocalData]);
     };
 
@@ -93,34 +93,42 @@ export default function Portfolio() {
         </div>
       </div>
 
-      {/* Modal Popup Detail Event */}
+      {/* Modal Popup Detail Event (Sudah Diperbaiki) */}
       {selectedEvent && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/90 backdrop-blur-md transition-opacity duration-300">
-          <div className="bg-[#0a0a0a] border border-white/10 rounded-2xl max-w-4xl w-full text-white relative shadow-2xl overflow-hidden animate-fade-in-up">
+          {/* Tambahan: max-h-[90vh] dan flex-col agar kotak dibatasi maksimal 90% layar */}
+          <div className="bg-[#0a0a0a] border border-white/10 rounded-2xl max-w-4xl w-full text-white relative shadow-2xl overflow-hidden animate-fade-in-up flex flex-col max-h-[90vh]">
+            {/* Tombol Close - Diberi z-50 agar selalu di atas konten yang di-scroll */}
             <button
               onClick={() => setSelectedEvent(null)}
-              className="absolute top-4 right-4 z-10 bg-black/50 p-2 rounded-full text-gray-400 hover:text-white hover:bg-[#ff2b2b] transition-colors backdrop-blur-sm"
+              className="absolute top-4 right-4 z-50 bg-black/50 p-2 rounded-full text-gray-400 hover:text-white hover:bg-[#ff2b2b] transition-colors backdrop-blur-sm"
             >
               <X size={24} />
             </button>
-            <div className="relative">
-              <Image
-                src={selectedEvent.image}
-                alt={selectedEvent.title}
-                width={800}
-                height={450}
-                className="w-full aspect-video object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] to-transparent h-full"></div>
-            </div>
-            <div className="p-8 -mt-16 relative z-10 text-center">
-              <h2 className="text-4xl font-bebas text-white tracking-wider mb-4">
-                {selectedEvent.title}
-              </h2>
-              <div className="w-16 h-1 bg-[#ff2b2b] rounded-full mx-auto mb-6"></div>
-              <p className="text-gray-300 text-lg leading-relaxed max-w-2xl mx-auto">
-                {selectedEvent.description}
-              </p>
+
+            {/* Area yang bisa di-scroll (overflow-y-auto) */}
+            <div className="overflow-y-auto custom-scrollbar w-full flex-1">
+              <div className="relative">
+                <Image
+                  src={selectedEvent.image}
+                  alt={selectedEvent.title}
+                  width={800}
+                  height={450}
+                  className="w-full aspect-video object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] to-transparent h-full"></div>
+              </div>
+
+              {/* pb-8 ditambahkan agar ada ruang kosong di bawah saat di-scroll mentok */}
+              <div className="p-8 pb-12 -mt-16 relative z-10 text-center">
+                <h2 className="text-4xl font-bebas text-white tracking-wider mb-4">
+                  {selectedEvent.title}
+                </h2>
+                <div className="w-16 h-1 bg-[#ff2b2b] rounded-full mx-auto mb-6"></div>
+                <p className="text-gray-300 text-lg leading-relaxed max-w-2xl mx-auto whitespace-pre-wrap">
+                  {selectedEvent.description}
+                </p>
+              </div>
             </div>
           </div>
         </div>
