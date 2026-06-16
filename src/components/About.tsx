@@ -6,7 +6,7 @@ export default function About() {
     {
       name: "Ivan",
       role: "Keyboardis",
-      ig: "https://www.instagram.com/vestiapani/",
+      ig: "https://www.instagram.com/vestiapani_/",
     },
     { name: "Bayu", role: "Bassis", ig: "https://www.instagram.com/ubayu_/" },
     {
